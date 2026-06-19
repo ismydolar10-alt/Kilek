@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFD4AF37"
+        android:pathData="M54,15 L86,22 L86,55 C86,75 72,90 54,95 C36,90 22,75 22,55 L22,22 Z" />
+    <path
+        android:fillColor="#FF102830"
+        android:pathData="M54,20 L80,26 L80,55 C80,72 68,85 54,89 C40,85 28,72 28,55 L28,26 Z" />
+    <!-- Center Guild Gold Star -->
+    <path
+        android:fillColor="#FFD4AF37"
+        android:pathData="M54,34 L58,45 L70,45 L60,52 L64,63 L54,56 L44,63 L48,52 L38,45 L50,45 Z" />
+    <!-- Handle shield highlight lines -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,23 L54,30 L73,26 Z" />
+</vector>

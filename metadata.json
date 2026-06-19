@@ -1,0 +1,6 @@
+{
+  "name": "Guild Hunter",
+  "description": "NID-verified, location-based odd jobs marketplace and community for requestors and hunters with escrow payment, AI disputes and Yourself feed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
